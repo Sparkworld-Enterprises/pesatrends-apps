@@ -15,6 +15,8 @@ Official Android downloads from Sparkworld Enterprises, the team behind [pesatre
 2. Open the downloaded file. If Android asks, allow your browser to install apps.
 3. Tap **Install**, then open the app.
 
+Google Play Protect can block PesaTrends, KopaWapi and Fuliza Predictor when you download them here, because they can ask to read SMS. If that happens, please leave Play Protect on and use [pesatrends.com](https://pesatrends.com) in your browser instead.
+
 To update, download the newer version from this page and install it over the old one. The apps do not update themselves.
 
 ## Your messages and privacy
